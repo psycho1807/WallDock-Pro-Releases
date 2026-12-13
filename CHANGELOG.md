@@ -4,6 +4,24 @@ Ce dépôt public héberge les APK de WallDock Pro. Le code source de la version
 
 This public repository hosts WallDock Pro APKs. The Pro source code lives in a separate repository.
 
+## 0.19.4-pro — Visio depuis le téléphone / Video call from your phone (13/12/2026)
+
+- Appel vidéo d'un téléphone vers une tablette depuis Home Assistant, y compris à distance. La tablette sonne ; caméra et micro ne s'ouvrent qu'après « Décrocher ».
+
+*Video call from a phone to a wall tablet through Home Assistant. Camera and microphone open only after answering.*
+
+## 0.18.7-pro — Photos entières / Whole photos (13/12/2026)
+
+- Écran de veille photos : option pour afficher la photo entière, sans recadrage.
+
+*Screensaver option to show the whole photo without cropping.*
+
+## 0.18.5-pro — Mode invité / Guest mode
+
+- Les gestes système Android sont bloqués pendant le verrouillage tactile.
+
+*Android system gestures are blocked while touch is locked.*
+
 ## 0.18.4-pro — Gotham pendant toute la conversation / Full-conversation Gotham (18/11/2026)
 
 - L'overlay **Gotham élégant** est désormais utilisé pendant l'écoute, la réflexion, la réponse vocale et les erreurs.

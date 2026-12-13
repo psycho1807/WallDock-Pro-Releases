@@ -22,6 +22,19 @@ Mises à jour automatiques dans l'appli, ou avec [Obtainium](https://github.com/
 - Réglages → **Licence WallDock Pro** → coller la clé → **Activer**. *Settings → WallDock Pro licence → paste the key → Activate.*
 - Sans licence, l'appli continue de fonctionner comme la version gratuite. *Without a licence, the app keeps working like the free version.*
 
+## Nouveautés WallDock Pro 0.19.4 — Visio depuis le téléphone
+
+**Appelez la maison en vidéo.** Depuis Home Assistant sur votre téléphone, appelez une tablette, y compris à distance. La tablette sonne avec un nouvel écran d'appel : la caméra et le micro ne s'ouvrent qu'après **Décrocher**.
+
+Il faut : Home Assistant en **https**, un compte **administrateur** sur le téléphone, et l'autorisation **« Afficher par-dessus les autres applis »** sur la tablette. L'appel utilise aussi une carte Home Assistant (`walldock-visio-card`), **pas encore disponible au téléchargement**.
+
+*Video-call a wall tablet from Home Assistant on your phone, even away from home. The tablet rings; camera and microphone open only after you answer. Requires https, an administrator account, the "display over other apps" permission, and a Home Assistant card (`walldock-visio-card`) that is not yet available for download.*
+
+### Aussi depuis la 0.18.4
+
+- **Écran de veille photos** (0.18.7) : option « Afficher la photo entière, sans recadrage ». *Show the whole photo without cropping.*
+- **Mode invité** (0.18.5) : les gestes système Android (notifications, retour) sont bloqués pendant le verrouillage tactile. *System gestures are blocked while touch is locked.*
+
 ## Nouveautés WallDock Pro 0.18.4 — Gotham intégral et Alfred
 
 **Personnalisez le nom de votre assistant.** WallDock Pro peut afficher **A.L.F.R.E.D.**, J.A.R.V.I.S. ou un autre nom dans l'animation vocale. Le changement du nom affiché **ne modifie pas automatiquement le mot de réveil** : un mot personnalisé s'apprend directement sur la tablette (fonction expérimentale).
@@ -65,6 +78,7 @@ Voici une capture de l'interface Jarvis intégrée à WallDock Pro :
 
 - Mots de réveil au choix (Hey Jarvis, Okay Nabu, Alexa, Hey Mycroft…) et mot personnalisé — *wake word choice and custom wake word*
 - Interphone entre tablettes — *intercom between tablets*
+- Appel vidéo d'un téléphone vers une tablette — *video call from a phone to a tablet*
 - Écran de la tablette en direct dans Home Assistant, avec clics et gestes — *live tablet screen in Home Assistant, with taps and swipes*
 - Kiosque verrouillé (propriétaire de l'appareil) — *locked kiosk (device owner)*
 - Administration à distance : page web + API REST — *remote admin web page + REST API*
