@@ -55,6 +55,10 @@ tablets:
 
 Les textes de la carte sont en français pour l'instant. *The card is in French for now.*
 
+![Carte « Appeler la maison » dans Home Assistant](images/visio-carte.png)
+
+*La carte sur le téléphone, ici avec un style personnalisé ; l'apparence dépend de votre thème. Shown with custom styling; the look follows your theme.*
+
 ### Aussi depuis la 0.18.4
 
 - **Écran de veille photos** (0.18.7) : option « Afficher la photo entière, sans recadrage ». *Show the whole photo without cropping.*
