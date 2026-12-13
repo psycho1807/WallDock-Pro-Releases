@@ -26,9 +26,30 @@ Mises à jour automatiques dans l'appli, ou avec [Obtainium](https://github.com/
 
 **Appelez la maison en vidéo.** Depuis Home Assistant sur votre téléphone, appelez une tablette, y compris à distance. La tablette sonne avec un nouvel écran d'appel : la caméra et le micro ne s'ouvrent qu'après **Décrocher**.
 
-Il faut : Home Assistant en **https**, un compte **administrateur** sur le téléphone, et l'autorisation **« Afficher par-dessus les autres applis »** sur la tablette. L'appel utilise aussi une carte Home Assistant (`walldock-visio-card`), **pas encore disponible au téléchargement**.
+Il faut : Home Assistant en **https**, un compte **administrateur** sur le téléphone, et l'autorisation **« Afficher par-dessus les autres applis »** sur la tablette. Le bouton d'appel est une carte Home Assistant à installer une fois (ci-dessous).
 
-*Video-call a wall tablet from Home Assistant on your phone, even away from home. The tablet rings; camera and microphone open only after you answer. Requires https, an administrator account, the "display over other apps" permission, and a Home Assistant card (`walldock-visio-card`) that is not yet available for download.*
+*Video-call a wall tablet from Home Assistant on your phone, even away from home. The tablet rings; camera and microphone open only after you answer. Requires https, an administrator account, the "display over other apps" permission, and a Home Assistant card, installed once (below).*
+
+### Installer la carte d'appel / Install the call card
+
+La tablette doit avoir WallDock Pro 0.19.4 ou plus récent et être ajoutée à Home Assistant (intégration ESPHome). *The tablet needs WallDock Pro 0.19.4 or later, added to Home Assistant through ESPHome.*
+
+1. Téléchargez **[walldock-visio-card.js](https://raw.githubusercontent.com/psycho1807/WallDock-Pro-Releases/main/walldock-visio-card.js)** (clic droit → Enregistrer sous) et copiez-le dans `/config/www/`. Si le dossier `www` n'existait pas, redémarrez Home Assistant. *Save the file into `/config/www/` (restart Home Assistant if you had to create that folder).*
+2. Paramètres → Tableaux de bord → ⋮ → **Ressources** → Ajouter : URL `/local/walldock-visio-card.js`, type **Module JavaScript**. Le menu Ressources n'apparaît qu'avec le mode avancé sur certaines versions. *Add it as a JavaScript module resource.*
+3. Trouvez le nom de votre tablette : Outils de développement → Actions → cherchez `_visio`. Dans `esphome.walldock_abc123_visio`, le nom est `walldock_abc123`. *Find the tablet name in Developer tools → Actions.*
+4. Ajoutez une carte « Manuelle » à un tableau de bord / *add a manual card*:
+
+```yaml
+type: custom:walldock-visio-card
+title: Appeler la maison
+tablets:
+  - name: Salon
+    device: walldock_abc123   # remplacez par le nom de votre tablette
+```
+
+5. Sur le téléphone, ouvrez ce tableau de bord, touchez la tablette à appeler et autorisez la caméra et le micro. *Open the dashboard on your phone, tap the tablet and allow camera and microphone.*
+
+Les textes de la carte sont en français pour l'instant. *The card is in French for now.*
 
 ### Aussi depuis la 0.18.4
 
