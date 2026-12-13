@@ -26,6 +26,10 @@ Mises à jour automatiques dans l'appli, ou avec [Obtainium](https://github.com/
 
 **Appelez la maison en vidéo.** Depuis Home Assistant sur votre téléphone, appelez une tablette, y compris à distance. La tablette sonne avec un nouvel écran d'appel : la caméra et le micro ne s'ouvrent qu'après **Décrocher**.
 
+![Écran d'appel de WallDock Pro sur la tablette](images/visio.png)
+
+*Visuel illustratif de l'écran d'appel. Illustration of the incoming call screen.*
+
 Il faut : Home Assistant en **https**, un compte **administrateur** sur le téléphone, et l'autorisation **« Afficher par-dessus les autres applis »** sur la tablette. Le bouton d'appel est une carte Home Assistant à installer une fois (ci-dessous).
 
 *Video-call a wall tablet from Home Assistant on your phone, even away from home. The tablet rings; camera and microphone open only after you answer. Requires https, an administrator account, the "display over other apps" permission, and a Home Assistant card, installed once (below).*
